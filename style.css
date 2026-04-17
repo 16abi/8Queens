@@ -1,0 +1,484 @@
+ #div{
+    display: flex;
+    padding-left: 400px;
+    padding-top: 20px;
+    flex-wrap: wrap;
+    width: 400px;
+    height: 20px;
+
+
+ }
+#game{
+    color: blueviolet;
+    padding-left: 455px;
+}
+
+#btn_1{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_2{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_3{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_4{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_5{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_6{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_7{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_8{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_9{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_10{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_11{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_12{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_13{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_14{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_15{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_16{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_17{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_18{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_19{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_20{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_21{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_22{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_23{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_24{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_25{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_26{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_27{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_28{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_29{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_30{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_31{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_32{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_33{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_34{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_35{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+    
+
+}
+#btn_36{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_37{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_38{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_39{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_40{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+
+}
+#btn_41{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_42{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_43{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_44{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_45{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_46{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_47{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_48{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_49{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_50{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_51{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_52{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_53{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_54{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_55{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_56{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_57{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_58{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_59{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_60{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+
+}
+#btn_61{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+}
+#btn_62{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+}
+#btn_63{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+}
+#btn_64{
+    background-color: rgb(169, 177, 177);
+    width:50px ;
+    height: 50px;
+    font-size: 35px;
+}
+#btn{
+    background-color: rgb(71, 226, 118);
+    width:150px ;
+    height: 50px;
+    font-size: 20px; 
+}
+#reset{
+    padding-top: 400px;
+    padding-left: 520px;
+}
+
+
+
+
+
+

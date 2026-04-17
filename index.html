@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="game">8 QUEENS PUZZLE</h1>
+    <div id="div">
+    <button id="btn_1" onclick="click1()"></button>
+    <button id="btn_2" onclick="click2()"></button>
+    <button id="btn_3" onclick="click3()"></button>
+    <button id="btn_4" onclick="click4()"></button>
+    <button id="btn_5" onclick="click5()"></button>
+    <button id="btn_6" onclick="click6()"></button>
+    <button id="btn_7" onclick="click7()"></button>
+    <button id="btn_8" onclick="click8()"></button>
+    <button id="btn_9" onclick="click9()"></button>
+    <button id="btn_10" onclick="click10()"></button>
+    <button id="btn_11" onclick="click11()"></button>
+    <button id="btn_12" onclick="click12()"></button>
+    <button id="btn_13" onclick="click13()"></button>
+    <button id="btn_14" onclick="click14()"></button>
+    <button id="btn_15" onclick="click15()"></button>
+    <button id="btn_16" onclick="click16()"></button>
+    <button id="btn_17" onclick="click17()"></button>
+    <button id="btn_18" onclick="click18()"></button>
+    <button id="btn_19" onclick="click19()"></button>
+    <button id="btn_20" onclick="click20()"></button>
+    <button id="btn_21" onclick="click21()"></button>
+    <button id="btn_22" onclick="click22()" ></button>
+    <button id="btn_23" onclick="click23()"></button>
+    <button id="btn_24" onclick="click24()"></button>
+    <button id="btn_25" onclick="click25()"></button>
+    <button id="btn_26" onclick="click26()"></button>
+    <button id="btn_27" onclick="click27()"></button>
+    <button id="btn_28" onclick="click28()"></button>
+    <button id="btn_29" onclick="click29()"></button>
+    <button id="btn_30" onclick="click30()"></button>
+    <button id="btn_31" onclick="click31()"></button>
+    <button id="btn_32" onclick="click32()"></button>
+    <button id="btn_33" onclick="click33()" ></button>
+    <button id="btn_34" onclick="click34()" ></button>
+    <button id="btn_35" onclick="click35()"></button>
+    <button id="btn_36" onclick="click36()"></button>
+    <button id="btn_37" onclick="click37()"></button>
+    <button id="btn_38" onclick="click38()"></button>
+    <button id="btn_39" onclick="click39()"></button>
+    <button id="btn_40" onclick="click40()"></button>
+    <button id="btn_41" onclick="click41()"></button>
+    <button id="btn_42" onclick="click42()"></button>
+    <button id="btn_43" onclick="click43()"></button>
+    <button id="btn_44" onclick="click44()"></button>
+    <button id="btn_45" onclick="click45()"></button>
+    <button id="btn_46" onclick="click46()"></button>
+    <button id="btn_47" onclick="click47()"></button>
+    <button id="btn_48" onclick="click48()"></button>
+    <button id="btn_49" onclick="click49()"></button>
+    <button id="btn_50" onclick="click50()"></button>
+    <button id="btn_51" onclick="click51()"></button>
+    <button id="btn_52" onclick="click52()"></button>
+    <button id="btn_53" onclick="click53()"></button>
+    <button id="btn_54" onclick="click54()"></button>
+    <button id="btn_55" onclick="click55()"></button>
+    <button id="btn_56" onclick="click56()"></button>
+    <button id="btn_57" onclick="click57()"></button>
+    <button id="btn_58" onclick="click58()"></button>
+    <button id="btn_59" onclick="click59()"></button>
+    <button id="btn_60" onclick="click60()"></button>
+    <button id="btn_61" onclick="click61()"></button>
+    <button id="btn_62" onclick="click62()"></button>
+    <button id="btn_63" onclick="click63()"></button>
+    <button id="btn_64" onclick="click64()"></button>
+    </div>
+    <div id="reset"><button id="btn" onclick="clickreset()">RESET</button></div>
+</body>
+</html>
+<script>
+    var one = document.getElementById("btn_1");
+    var two = document.getElementById("btn_2");
+    var three = document.getElementById("btn_3");
+    var four = document.getElementById("btn_4");
+    var five = document.getElementById("btn_5");
+    var six = document.getElementById("btn_6");
+    var seven = document.getElementById("btn_7");
+    var eight = document.getElementById("btn_8");
+    var nine = document.getElementById("btn_9");
+    var ten = document.getElementById("btn_10");
+    var eleven = document.getElementById("btn_11");
+    var twelve = document.getElementById("btn_12");
+    var thirteen = document.getElementById("btn_13");
+    var fourteen = document.getElementById("btn_14");
+    var fifteen = document.getElementById("btn_15");
+    var sixteen = document.getElementById("btn_16");
+    var seventeen= document.getElementById("btn_17");
+    var eighteen = document.getElementById("btn_18");
+    var nineteen = document.getElementById("btn_19");
+    var twenty = document.getElementById("btn_20");
+    var twenone = document.getElementById("btn_21");
+    var twentwo = document.getElementById("btn_22");
+    var twenthree = document.getElementById("btn_23");
+    var twenfour = document.getElementById("btn_24");
+    var twenfive= document.getElementById("btn_25");
+    var twensix = document.getElementById("btn_26");
+    var twenseven = document.getElementById("btn_27");
+    var tweneight = document.getElementById("btn_28");
+    var twennine= document.getElementById("btn_29");
+    var thirty = document.getElementById("btn_30");
+    var thirone = document.getElementById("btn_31");
+    var thirtwo  = document.getElementById("btn_32");
+    var thirthree = document.getElementById("btn_33");
+    var thirfour = document.getElementById("btn_34");
+    var thirfive= document.getElementById("btn_35");
+    var thirsix = document.getElementById("btn_36");
+    var thirseven = document.getElementById("btn_37");
+    var thireight = document.getElementById("btn_38");
+    var thirnine= document.getElementById("btn_39");
+    var forty = document.getElementById("btn_40");
+    var forone = document.getElementById("btn_41");
+    var fortwo  = document.getElementById("btn_42");
+    var forthree = document.getElementById("btn_43");
+    var forfour = document.getElementById("btn_44");
+    var forfive= document.getElementById("btn_45");
+    var forsix = document.getElementById("btn_46");
+    var forseven = document.getElementById("btn_47");
+    var foreight = document.getElementById("btn_48");
+    var fornine= document.getElementById("btn_49");
+    var fifty = document.getElementById("btn_50");
+    var fifone = document.getElementById("btn_51");
+    var fiftwo  = document.getElementById("btn_52");
+    var fifthree = document.getElementById("btn_53");
+    var fiffour = document.getElementById("btn_54");
+    var fiffive= document.getElementById("btn_55");
+    var fifsix = document.getElementById("btn_56");
+    var fifseven = document.getElementById("btn_57");
+    var fifeight = document.getElementById("btn_58");
+    var fifnine= document.getElementById("btn_59");
+    var sixty = document.getElementById("btn_60");
+    var sixone = document.getElementById("btn_61");
+    var sixtwo  = document.getElementById("btn_62");
+    var sixthree = document.getElementById("btn_63");
+    var sixfour = document.getElementById("btn_64");
+    var count=0;
+    function win(){
+        if(count==8){
+            alert("YOU WON!");
+            window.location.reload();
+        }
+    }
+    function clickreset(){
+        window.location.reload();
+    }
+                     
+    function click1(){
+        count++;
+        one.innerHTML="♕";
+        two.disabled=true;
+        three.disabled=true;
+        four.disabled=true;
+        five.disabled=true;
+        six.disabled=true;
+        seven.disabled=true;
+        eight.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        seventeen.disabled=true;
+        nineteen.disabled=true;
+        twenfive.disabled=true;
+        tweneight.disabled=true;
+        thirthree.disabled=true;
+        thirseven.disabled=true;
+        forone.disabled=true;
+        forsix.disabled=true;
+        fornine.disabled=true;
+        fiffive.disabled=true;
+        fifseven.disabled=true;
+        sixfour.disabled=true;
+        win();   
+    }
+    function click2(){
+        count++;
+        two.innerHTML="♕";
+        one.disabled=true;
+        three.disabled=true;
+        four.disabled=true;
+        five.disabled=true;
+        six.disabled=true;
+        seven.disabled=true;
+        eight.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        eighteen.disabled=true;
+        twenty.disabled=true;
+        twensix.disabled=true;
+        twennine.disabled=true;
+        thirfour.disabled=true;
+        thireight.disabled=true;
+        fortwo.disabled=true;
+        forseven.disabled=true;
+        fifty.disabled=true;
+        fifsix.disabled=true;
+        fifeight.disabled=true;
+        win();   
+    }
+    function click3(){
+        count++;
+        three.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        four.disabled=true;
+        five.disabled=true;
+        six.disabled=true;
+        seven.disabled=true;
+        eight.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        seventeen.disabled=true;
+        nineteen.disabled=true;
+        twenone.disabled=true;
+        twenseven.disabled=true;
+        thirty.disabled=true;
+        thirfive.disabled=true;
+        thirnine.disabled=true;
+        forthree.disabled=true;
+        foreight.disabled=true;
+        fifone.disabled=true;
+        fifnine.disabled=true;
+        fifeight.disabled=true;
+        win();
+    }
+    function click4(){
+        count++;
+        four.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        three.disabled=true;
+        five.disabled=true;
+        six.disabled=true;
+        seven.disabled=true;
+        eight.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        eighteen.disabled=true;
+        twenty.disabled=true;
+        twentwo.disabled=true;
+        twenfive.disabled=true;
+        tweneight.disabled=true;
+        thirone.disabled=true;
+        thirsix.disabled=true;
+        forty.disabled=true;
+        forfour.disabled=true;
+        fiftwo.disabled=true;
+        sixty.disabled=true;
+        win(); 
+    }
+    function click5(){
+        count++;
+        five.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        three.disabled=true;
+        four.disabled=true;
+        six.disabled=true;
+        seven.disabled=true;
+        eight.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        nineteen.disabled=true;
+        twenone.disabled=true;
+        twenthree.disabled=true;
+        twensix.disabled=true;
+        twennine.disabled=true;
+        thirtwo.disabled=true;
+        thirthree.disabled=true;
+        thirseven.disabled=true;
+        forfive.disabled=true;
+        fifthree.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click6(){
+        count++;
+        six.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        three.disabled=true;
+        four.disabled=true;
+        five.disabled=true;
+        seven.disabled=true;
+        eight.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        twenty.disabled=true;
+        twentwo.disabled=true;
+        twenfour.disabled=true;
+        twenseven.disabled=true;
+        thirty.disabled=true;
+        thirfour.disabled=true;
+        thireight.disabled=true;
+        forone.disabled=true;
+        forsix.disabled=true;
+        fiffour.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click7(){
+        count++;
+        seven.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        three.disabled=true;
+        four.disabled=true;
+        five.disabled=true;
+        six.disabled=true;
+        eight.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        twenone.disabled=true;
+        twenthree.disabled=true;
+        tweneight.disabled=true;
+        thirone.disabled=true;
+        thirfive.disabled=true;
+        thirnine.disabled=true;
+        fortwo.disabled=true;
+        forseven.disabled=true;
+        fornine.disabled=true;
+        fiffive.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click8(){
+        count++;
+        eight.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        three.disabled=true;
+        four.disabled=true;
+        five.disabled=true;
+        six.disabled=true;
+        seven.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        twentwo.disabled=true;
+        twenfour.disabled=true;
+        twennine.disabled=true;
+        thirtwo.disabled=true;
+        thirsix.disabled=true;
+        forty.disabled=true;
+        forthree.disabled=true;
+        foreight.disabled=true;
+        fifty.disabled=true;
+        fifsix.disabled=true;
+        fifseven.disabled=true;
+        sixfour.disabled=true;
+        win(); 
+    }
+    function click9(){
+        count++;
+        nine.innerHTML="♕";
+        one.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        twenfive.disabled=true;
+        twenseven.disabled=true;
+        thirthree.disabled=true;
+        thirsix.disabled=true;
+        forone.disabled=true;
+        forfive.disabled=true;
+        fornine.disabled=true;
+        fiffour.disabled=true;
+        fifseven.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click10(){
+        count++;
+        ten.innerHTML="♕";
+        one.disabled=true;
+        two.disabled=true;
+        three.disabled=true;
+        nine.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twensix.disabled=true;
+        tweneight.disabled=true;
+        thirfour.disabled=true;
+        thirseven.disabled=true;
+        fortwo.disabled=true;
+        forsix.disabled=true;
+        fifty.disabled=true;
+        fiffive.disabled=true;
+        fifeight.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click11(){
+        count++;
+        eleven.innerHTML="♕";
+        two.disabled=true;
+        four.disabled=true;
+        three.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true; 
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        twenfive.disabled=true;
+        twennine.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenseven.disabled=true;
+        thirfive.disabled=true;
+        thireight.disabled=true;
+        forthree.disabled=true;
+        forseven.disabled=true;
+        fifone.disabled=true;
+        fifsix.disabled=true;
+        fifnine.disabled=true;
+        twenty.disabled=true;
+        win();
+    }
+    function click12(){
+        count++;
+        twelve.innerHTML="♕";
+        five.disabled=true;
+        four.disabled=true;
+        three.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twensix.disabled=true;
+        tweneight.disabled=true;
+        thirty.disabled=true;
+        thirsix.disabled=true;
+        thirthree.disabled=true;
+        thirnine.disabled=true;
+        forfour.disabled=true;
+        foreight.disabled=true;
+        fiftwo.disabled=true;
+        sixty.disabled=true;
+        win(); 
+    }
+    function click13(){
+        count++;
+        thirteen.innerHTML="♕";
+        five.disabled=true;
+        four.disabled=true;
+        six.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenseven.disabled=true;
+        twennine.disabled=true;
+        thirone.disabled=true;
+        thirfour.disabled=true;
+        thirseven.disabled=true;
+        forty.disabled=true;
+        forfive.disabled=true;
+        forone.disabled=true;
+        fifthree.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click14(){
+        count++;
+        fourteen.innerHTML="♕";
+        five.disabled=true;
+        seven.disabled=true;
+        six.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        twenthree.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        tweneight.disabled=true;
+        thirty.disabled=true;
+        thirtwo.disabled=true;
+        thirfive.disabled=true;
+        thireight.disabled=true;
+        fortwo.disabled=true;
+        forsix.disabled=true;
+        fornine.disabled=true;
+        fiffour.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click15(){
+        count++;
+        fifteen.innerHTML="♕";
+        eight.disabled=true;
+        seven.disabled=true;
+        six.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        sixteen.disabled=true;
+        twenthree.disabled=true;
+        twentwo.disabled=true;
+        twenfour.disabled=true;
+        twennine.disabled=true;
+        thirsix.disabled=true;
+        thirnine.disabled=true;
+        thirone.disabled=true;
+        forthree.disabled=true;
+        forseven.disabled=true;
+        fifty.disabled=true;
+        fiffive.disabled=true;
+        fifseven.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click16(){
+        count++;
+        sixteen.innerHTML="♕";
+        eight.disabled=true;
+        seven.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        thirty.disabled=true;
+        thirtwo.disabled=true;
+        thirseven.disabled=true;
+        forty.disabled=true;
+        forfour.disabled=true;
+        foreight.disabled=true;
+        fifone.disabled=true;
+        fifsix.disabled=true;
+        fifeight.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click17(){
+        count++;
+        seventeen.innerHTML="♕";
+        one.disabled=true;
+        three.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        thirthree.disabled=true;
+        thirfive.disabled=true;
+        forone.disabled=true;
+        forfour.disabled=true;
+        fornine.disabled=true;
+        fifthree.disabled=true;
+        fifseven.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click18(){
+        count++;
+        eighteen.innerHTML="♕";
+        two.disabled=true;
+        four.disabled=true;
+        nine.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        seventeen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        thirfour.disabled=true;
+        thirsix.disabled=true;
+        fortwo.disabled=true;
+        forfive.disabled=true;
+        fifty.disabled=true;
+        fiffour.disabled=true;
+        fifeight.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click19(){
+        count++;
+        nineteen.innerHTML="♕";
+        one.disabled=true;
+        three.disabled=true;
+        five.disabled=true;
+        ten.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twenseven.disabled=true;
+        twensix.disabled=true;
+        tweneight.disabled=true;
+        thirthree.disabled=true;
+        thirfive.disabled=true;
+        thirseven.disabled=true;
+        forthree.disabled=true;
+        forsix.disabled=true;
+        fifone.disabled=true;
+        fifnine.disabled=true;
+        fiffive.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click20(){
+        count++;
+        twenty.innerHTML="♕";
+        two.disabled=true;
+        four.disabled=true;
+        six.disabled=true;
+        eleven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twenseven.disabled=true;
+        twennine.disabled=true;
+        tweneight.disabled=true;
+        thirfour.disabled=true;
+        thirsix.disabled=true;
+        thireight.disabled=true;
+        forone.disabled=true;
+        forfour.disabled=true;
+        forseven.disabled=true;
+        fiftwo.disabled=true;
+        fifsix.disabled=true;
+        sixty.disabled=true;
+        win();
+    }
+    function click21(){
+        count++;
+        twenone.innerHTML="♕";
+        three.disabled=true;
+        five.disabled=true;
+        seven.disabled=true;
+        twelve.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twennine.disabled=true;
+        tweneight.disabled=true;
+        thirty.disabled=true;
+        thirfive.disabled=true;
+        thirseven.disabled=true;
+        thirnine.disabled=true;
+        fortwo.disabled=true;
+        forfive.disabled=true;
+        foreight.disabled=true;
+        fornine.disabled=true;
+        fifthree.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click22(){
+        count++;
+        twentwo.innerHTML="♕";
+        four.disabled=true;
+        six.disabled=true;
+        eight.disabled=true;
+        thirteen.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirsix.disabled=true;
+        thireight.disabled=true;
+        forty.disabled=true;
+        forthree.disabled=true;
+        forsix.disabled=true;
+        fifty.disabled=true;
+        fifseven.disabled=true;
+        fiffour.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click23(){
+        count++;
+        twenthree.innerHTML="♕";
+        five.disabled=true;
+        seven.disabled=true;
+        fourteen.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenfour.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirseven.disabled=true;
+        thirnine.disabled=true;
+        forfour.disabled=true;
+        forseven.disabled=true;
+        fifone.disabled=true;
+        fifeight.disabled=true;
+        fiffive.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click24(){
+        count++;
+        twenfour.innerHTML="♕";
+        six.disabled=true;
+        eight.disabled=true;
+        fifteen.disabled=true;
+        sixteen.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thireight.disabled=true;
+        forty.disabled=true;
+        forfive.disabled=true;
+        foreight.disabled=true;
+        fiftwo.disabled=true;
+        fifsix.disabled=true;
+        fifnine.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click25(){
+        count++;
+        twenfive.innerHTML="♕";
+        one.disabled=true;
+        nine.disabled=true;
+        four.disabled=true;
+        eleven.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        forone.disabled=true;
+        forthree.disabled=true;
+        fornine.disabled=true;
+        fiftwo.disabled=true;
+        fifseven.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click26(){
+        count++;
+        twensix.innerHTML="♕";
+        two.disabled=true;
+        five.disabled=true;
+        ten.disabled=true;
+        twelve.disabled=true;
+        seventeen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenfive.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true;
+        fortwo.disabled=true;
+        forfour.disabled=true;
+        fifty.disabled=true;
+        fifthree.disabled=true;
+        fifeight.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click27(){
+        count++;
+        twenseven.innerHTML="♕";
+        three.disabled=true;
+        six.disabled=true;
+        nine.disabled=true;
+        eleven.disabled=true;
+        thirteen.disabled=true;
+        eighteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true;
+        thirsix.disabled=true;
+        forone.disabled=true;
+        forthree.disabled=true;
+        forfive.disabled=true;
+        fifone.disabled=true;
+        fiffour.disabled=true;
+        fifnine.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click28(){
+        count++;
+        tweneight.innerHTML="♕";
+        one.disabled=true;
+        four.disabled=true;
+        seven.disabled=true;
+        ten.disabled=true;
+        twelve.disabled=true;
+        fourteen.disabled=true;
+        nineteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirfive.disabled=true;
+        thirsix.disabled=true;
+        thirseven.disabled=true;
+        fortwo.disabled=true;
+        forfour.disabled=true;
+        forsix.disabled=true;
+        fornine.disabled=true;
+        fiftwo.disabled=true;
+        fiffive.disabled=true;
+        sixty.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click29(){
+        count++;
+        twennine.innerHTML="♕";
+        two.disabled=true;
+        five.disabled=true;
+        eight.disabled=true;
+        eleven.disabled=true;
+        thirteen.disabled=true;
+        fifteen.disabled=true;
+        twenty.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirseven.disabled=true;
+        thirsix.disabled=true;
+        thireight.disabled=true;
+        forthree.disabled=true;
+        forfive.disabled=true;
+        forseven.disabled=true;
+        fifty.disabled=true;
+        fifthree.disabled=true;
+        fifsix.disabled=true;
+        fifseven.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click30(){
+        count++;
+        thirty.innerHTML="♕";
+        three.disabled=true;
+        six.disabled=true;
+        twelve.disabled=true;
+        fourteen.disabled=true;
+        sixteen.disabled=true;
+        twenone.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirseven.disabled=true;
+        thirnine.disabled=true;
+        thireight.disabled=true;
+        forfour.disabled=true;
+        forsix.disabled=true;
+        foreight.disabled=true;
+        fifone.disabled=true;
+        fiffour.disabled=true;
+        fifeight.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click31(){
+        count++;
+        thirone.innerHTML="♕";
+        four.disabled=true;
+        seven.disabled=true;
+        thirteen.disabled=true;
+        fifteen.disabled=true;
+        twentwo.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirtwo.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forfive.disabled=true;
+        forseven.disabled=true;
+        fiftwo.disabled=true;
+        fiffive.disabled=true;
+        fifnine.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click32(){
+        count++;
+        thirtwo.innerHTML="♕";
+        eight.disabled=true;
+        five.disabled=true;
+        fourteen.disabled=true;
+        sixteen.disabled=true;
+        twenthree.disabled=true;
+        twenfour.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forsix.disabled=true;
+        foreight.disabled=true;
+        fifthree.disabled=true;
+        fifsix.disabled=true;
+        sixty.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click33(){
+        count++;
+        thirthree.innerHTML="♕";
+        one.disabled=true;
+        five.disabled=true;
+        nine.disabled=true;
+        twelve.disabled=true;
+        seventeen.disabled=true;
+        nineteen.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true;
+        thirsix.disabled=true;  
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forone.disabled=true;
+        fortwo.disabled=true;
+        fornine.disabled=true;
+        fifone.disabled=true;
+        fifseven.disabled=true;
+        sixty.disabled=true;
+        win();
+    }
+    function click34(){
+        count++;
+        thirfour.innerHTML="♕";
+        two.disabled=true;
+        six.disabled=true;
+        ten.disabled=true;
+        thirteen.disabled=true;
+        eighteen.disabled=true;
+        twenty.disabled=true;
+        twenfive.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        thirthree.disabled=true;
+        thirfive.disabled=true;
+        thirsix.disabled=true;  
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forone.disabled=true;
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        fifty.disabled=true;
+        fiftwo.disabled=true;
+        fifeight.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click35(){
+        count++;
+        thirfive.innerHTML="♕";
+        three.disabled=true;
+        seven.disabled=true;
+        eleven.disabled=true;
+        fourteen.disabled=true;
+        seventeen.disabled=true;
+        nineteen.disabled=true;
+        twenone.disabled=true;
+        twensix.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirsix.disabled=true;  
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forfour.disabled=true;
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        fornine.disabled=true;
+        fifone.disabled=true;
+        fifthree.disabled=true;
+        fifnine.disabled=true;
+        sixtwo.disabled=true;
+        win(); 
+    }
+    function click36(){
+        count++;
+        thirsix.innerHTML="♕";
+        four.disabled=true;
+        eight.disabled=true;
+        nine.disabled=true;
+        twelve.disabled=true;
+        fifteen.disabled=true;
+        eighteen.disabled=true;
+        twenty.disabled=true;
+        twentwo.disabled=true;
+        twenseven.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true;  
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        fifty.disabled=true;
+        fiftwo.disabled=true;
+        fiffour.disabled=true;
+        fifseven.disabled=true;
+        sixty.disabled=true;
+        sixtythree.disabled=true;
+        win();
+    }
+    function click37(){
+        count++;
+        thirseven.innerHTML="♕";
+        one.disabled=true;
+        five.disabled=true;
+        ten.disabled=true;
+        thirteen.disabled=true;
+        sixteen.disabled=true;
+        nineteen.disabled=true;
+        twenone.disabled=true;
+        twenthree.disabled=true;
+        tweneight.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true; 
+        thirsix.disabled=true; 
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forsix.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        fifone.disabled=true;
+        fifthree.disabled=true;
+        fiffive.disabled=true;
+        fifeight.disabled=true;
+        sixone.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click38(){
+        count++;
+        thireight.innerHTML="♕";
+        two.disabled=true;
+        six.disabled=true;
+        eleven.disabled=true;
+        fourteen.disabled=true;
+        twenty.disabled=true;
+        twentwo.disabled=true;
+        twenfour.disabled=true;
+        twennine.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true; 
+        thirsix.disabled=true; 
+        thirseven.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        fiftwo.disabled=true;
+        fiffour.disabled=true;
+        fifsix.disabled=true;
+        fifnine.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click39(){
+        count++;
+        thirnine.innerHTML="♕";
+        seven.disabled=true;
+        three.disabled=true;
+        twelve.disabled=true;
+        fifteen.disabled=true;
+        twenone.disabled=true;
+        twenthree.disabled=true;
+        thirty.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true; 
+        thirsix.disabled=true; 
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        forty.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fifthree.disabled=true;
+        fiffive.disabled=true;
+        sixty.disabled=true;
+        sixthree.disabled=true;
+        win();
+        
+    }
+    function click40(){
+        count++;
+        forty.innerHTML="♕";
+        four.disabled=true;
+        eight.disabled=true;
+        thirteen.disabled=true;
+        sixteen.disabled=true;
+        twentwo.disabled=true;
+        twenfour.disabled=true;
+        thirone.disabled=true;
+        thirtwo.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true; 
+        thirsix.disabled=true; 
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fiffour.disabled=true;
+        fifsix.disabled=true;
+        sixone.disabled=true;
+        sixfour.disabled=true;
+        win();
+        
+    }
+    function click41(){
+        count++;
+        forone.innerHTML="♕";
+        one.disabled=true;
+        six.disabled=true;
+        nine.disabled=true;
+        thirteen.disabled=true;
+        seventeen.disabled=true;
+        twenty.disabled=true;
+        twenfive.disabled=true;
+        twenseven.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        fortwo.disabled=true; 
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifseven.disabled=true;
+        fifnine.disabled=true;
+        win();
+    }
+    function click42(){
+        count++;
+        fortwo.innerHTML="♕";
+        two.disabled=true;
+        seven.disabled=true;
+        ten.disabled=true;
+        fourteen.disabled=true;
+        eighteen.disabled=true;
+        twenone.disabled=true;
+        twensix.disabled=true;
+        tweneight.disabled=true;
+        thirthree.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true;
+        forone.disabled=true; 
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fifeight.disabled=true;
+        sixty.disabled=true;
+        win(); 
+    }
+    function click43(){
+        count++;
+        forthree.innerHTML="♕";
+        three.disabled=true;
+        eight.disabled=true;
+        eleven.disabled=true;
+        fifteen.disabled=true;
+        nineteen.disabled=true;
+        twentwo.disabled=true;
+        twenfive.disabled=true;
+        twenseven.disabled=true;
+        twennine.disabled=true;
+        thirfour.disabled=true;
+        thirfive.disabled=true;
+        thirsix.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifseven.disabled=true;
+        fifnine.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click44(){
+        count++;
+        forfour.innerHTML="♕";
+        four.disabled=true;
+        twelve.disabled=true;
+        sixteen.disabled=true;
+        seventeen.disabled=true;
+        twenty.disabled=true;
+        twenthree.disabled=true;
+        twensix.disabled=true;
+        tweneight.disabled=true;
+        thirty.disabled=true;
+        thirfive.disabled=true;
+        thirsix.disabled=true;
+        thirseven.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fifone.disabled=true;
+        fifthree.disabled=true;
+        fiftwo.disabled=true;
+        fifeight.disabled=true;
+        sixty.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click45(){
+        count++;
+        forfive.innerHTML="♕";
+        five.disabled=true;
+        nine.disabled=true;
+        thirteen.disabled=true;
+        eighteen.disabled=true;
+        twenone.disabled=true;
+        twenfour.disabled=true;
+        twenseven.disabled=true;
+        twennine.disabled=true;
+        thirone.disabled=true;
+        thirsix.disabled=true;
+        thireight.disabled=true;
+        thirseven.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fifnine.disabled=true;
+        sixone.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click46(){
+        count++;
+        forsix.innerHTML="♕";
+        one.disabled=true;
+        six.disabled=true;
+        ten.disabled=true;
+        fourteen.disabled=true;
+        nineteen.disabled=true;
+        twentwo.disabled=true;
+        tweneight.disabled=true;
+        thirty.disabled=true;
+        thirtwo.disabled=true;
+        thirseven.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        sixty.disabled=true;
+        sixtwo.disabled=true;
+        sixfour.disabled=true;
+        win(); 
+    }
+    function click47(){
+        count++;
+        forseven.innerHTML="♕";
+        two.disabled=true;
+        seven.disabled=true;
+        eleven.disabled=true;
+        fifteen.disabled=true;
+        twenty.disabled=true;
+        twenthree.disabled=true;
+        twennine.disabled=true;
+        thirone.disabled=true;
+        thireight.disabled=true;
+        thirnine.disabled=true
+        forty.disabled=true;;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        foreight.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        sixone.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click48(){
+        count++;
+        foreight.innerHTML="♕";
+        three.disabled=true;
+        eight.disabled=true;
+        twelve.disabled=true;
+        sixteen.disabled=true;
+        twenone.disabled=true;
+        twenfour.disabled=true;
+        thirty.disabled=true;
+        thirtwo.disabled=true;
+        thirnine.disabled=true;
+        forty.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        sixtwo.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click49(){
+        count++;
+        fornine.innerHTML="♕";
+        one.disabled=true;
+        seven.disabled=true;
+        nine.disabled=true;
+        fourteen.disabled=true;
+        seventeen.disabled=true;
+        twenone.disabled=true;
+        twenfive.disabled=true;
+        tweneight.disabled=true;
+        thirthree.disabled=true;
+        thirfive.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        win();
+    }
+    function click50(){
+        count++;
+        fifty.innerHTML="♕";
+        two.disabled=true;
+        eight.disabled=true;
+        ten.disabled=true;
+        fifteen.disabled=true;
+        eighteen.disabled=true;
+        twentwo.disabled=true;
+        twensix.disabled=true;
+        twennine.disabled=true;
+        thirfour.disabled=true;
+        thirsix.disabled=true;
+        forone.disabled=true; 
+        fortwo.disabled=true;
+        forthree.disabled=true;
+        fornine.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        win();
+    }
+    function click51(){
+        count++;
+        fifone.innerHTML="♕";
+        three.disabled=true;
+        eleven.disabled=true;
+        sixteen.disabled=true;
+        nineteen.disabled=true;
+        twenthree.disabled=true;
+        twenseven.disabled=true;
+        thirty.disabled=true;
+        thirthree.disabled=true;
+        thirfive.disabled=true;
+        thirseven.disabled=true;
+        fortwo.disabled=true; 
+        forthree.disabled=true;
+        forfour.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        win();
+    }
+    function click52(){
+        count++;
+        fiftwo.innerHTML="♕";
+        four.disabled=true;
+        twelve.disabled=true;
+        twenty.disabled=true;
+        nineteen.disabled=true;
+        twenfour.disabled=true;
+        twenfive.disabled=true;
+        tweneight.disabled=true;
+        thirone.disabled=true;
+        thirfour.disabled=true;
+        thirsix.disabled=true;
+        thireight.disabled=true; 
+        forthree.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        win();
+    }
+    function click53(){
+        count++;
+        fifthree.innerHTML="♕";
+        five.disabled=true;
+        thirteen.disabled=true;
+        seventeen.disabled=true;
+        twenone.disabled=true;
+        twensix.disabled=true;
+        twennine.disabled=true;
+        thirtwo.disabled=true;
+        thirfive.disabled=true;
+        thirseven.disabled=true;
+        thirnine.disabled=true;
+        forfour.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        win();
+    }
+    function click54(){
+        count++;
+        fiffour.innerHTML="♕";
+        six.disabled=true;
+        nine.disabled=true;
+        fourteen.disabled=true;
+        eighteen.disabled=true;
+        twentwo.disabled=true;
+        twenseven.disabled=true;
+        thirty.disabled=true;
+        thirsix.disabled=true;
+        thireight.disabled=true;
+        forty.disabled=true;
+        forfive.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+    function click55(){
+        count++;
+        fiffive.innerHTML="♕";
+        one.disabled=true;
+        seven.disabled=true;
+        ten.disabled=true;
+        fifteen.disabled=true;
+        nineteen.disabled=true;
+        twenthree.disabled=true;
+        tweneight.disabled=true;
+        thirone.disabled=true;
+        thirseven.disabled=true;
+        thirnine.disabled=true;
+        forsix.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fifsix.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click56(){
+        count++;
+        fifsix.innerHTML="♕";
+        two.disabled=true;
+        eight.disabled=true;
+        eleven.disabled=true;
+        sixteen.disabled=true;
+        twenty.disabled=true;
+        twenfour.disabled=true;
+        twennine.disabled=true;
+        thirtwo.disabled=true;
+        thireight.disabled=true;
+        forty.disabled=true;
+        forseven.disabled=true;
+        foreight.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click57(){
+        count++;
+        fifseven.innerHTML="♕";
+        one.disabled=true;
+        eight.disabled=true;
+        nine.disabled=true;
+        fifteen.disabled=true;
+        seventeen.disabled=true;
+        twentwo.disabled=true;
+        twenfive.disabled=true;
+        twennine.disabled=true;
+        thirthree.disabled=true;
+        thirsix.disabled=true;
+        forone.disabled=true;
+        forthree.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click58(){
+        count++;
+        fifeight.innerHTML="♕";
+        two.disabled=true;
+        ten.disabled=true;
+        sixteen.disabled=true;
+        eighteen.disabled=true;
+        twenthree.disabled=true;
+        twensix.disabled=true;
+        thirty.disabled=true;
+        thirfour.disabled=true;
+        thirseven.disabled=true;
+        fortwo.disabled=true;
+        forfour.disabled=true;
+        fornine.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fifseven.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click59(){
+        count++;
+        fifnine.innerHTML="♕";
+        three.disabled=true;
+        eleven.disabled=true;
+        nineteen.disabled=true;
+        twenfour.disabled=true;
+        twenseven.disabled=true;
+        thirone.disabled=true;
+        thirfive.disabled=true;
+        thireight.disabled=true;
+        forone.disabled=true;
+        forthree.disabled=true;
+        forfive.disabled=true;
+        fifty.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click60(){
+        count++;
+        sixty.innerHTML="♕";
+        four.disabled=true;
+        twelve.disabled=true;
+        twenty.disabled=true;
+        tweneight.disabled=true;
+        thirtwo.disabled=true;
+        thirthree.disabled=true;
+        thirsix.disabled=true;
+        thirnine.disabled=true;
+        fortwo.disabled=true;
+        forfour.disabled=true;
+        forsix.disabled=true;
+        fifone.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click61(){
+        count++;
+        sixone.innerHTML="♕";
+        five.disabled=true;
+        thirteen.disabled=true;
+        twenone.disabled=true;
+        twenfive.disabled=true;
+        twennine.disabled=true;
+        thirfour.disabled=true;
+        thirseven.disabled=true;
+        forty.disabled=true;
+        forthree.disabled=true;
+        forfive.disabled=true;
+        forseven.disabled=true;
+        fiftwo.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click62(){
+        count++;
+        sixtwo.innerHTML="♕";
+        six.disabled=true;
+        fourteen.disabled=true;
+        seventeen.disabled=true;
+        twentwo.disabled=true;
+        twensix.disabled=true;
+        thirty.disabled=true;
+        thirfive.disabled=true;
+        thireight.disabled=true;
+        forfour.disabled=true;
+        forsix.disabled=true;
+        foreight.disabled=true;
+        fifthree.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixthree.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click63(){
+        count++;
+        sixthree.innerHTML="♕";
+        seven.disabled=true;
+        nine.disabled=true;
+        fifteen.disabled=true;
+        eighteen.disabled=true;
+        twenthree.disabled=true;
+        twenseven.disabled=true;
+        thirone.disabled=true;
+        thirsix.disabled=true;
+        thirnine.disabled=true;
+        forfive.disabled=true;
+        forseven.disabled=true;
+        fiffour.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixfour.disabled=true;
+        win();
+    }
+    function click64(){
+        count++;
+        sixfour.innerHTML="♕";
+        one.disabled=true;
+        eight.disabled=true;
+        ten.disabled=true;
+        sixteen.disabled=true;
+        nineteen.disabled=true;
+        twenfour.disabled=true;
+        tweneight.disabled=true;
+        thirtwo.disabled=true;
+        thirseven.disabled=true;
+        forty.disabled=true;
+        forsix.disabled=true;
+        foreight.disabled=true;
+        fiffive.disabled=true;
+        fifsix.disabled=true;
+        fifseven.disabled=true;
+        fifeight.disabled=true;
+        fifnine.disabled=true;
+        sixty.disabled=true;
+        sixone.disabled=true;
+        sixtwo.disabled=true;
+        sixthree.disabled=true;
+        win();
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
